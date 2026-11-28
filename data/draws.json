@@ -1,7 +1,7 @@
 {
   "game": "大樂透",
   "source": "Taiwan Lottery official query API (historical monthly range)",
-  "updated_at": "2026-11-27T15:27:59+00:00",
+  "updated_at": "2026-11-28T21:50:15+00:00",
   "draw_count": 2191,
   "draws": [
     {
